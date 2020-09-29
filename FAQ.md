@@ -1,7 +1,7 @@
 # FAQ
 
 ## Why is the scraper so slow?
-Instagram tried to prevent scraping. To that end, when it detects automatic access to its data it will block access. One way to prevent this is to leave enough time between requests to the site that Instagram's scrape detection is not triggered. Unfortunately, this has the obvious side effect of making scrapes slower.
+Instagram tries to prevent scraping. To that end, when it detects automatic access to its data it will block access. One way to prevent this is to leave enough time between requests to the site that Instagram's scrape detection is not triggered. Unfortunately, this has the obvious side effect of making scrapes slower.
 
 ## What should I do if I found a bug?
 Please [create an issue](https://github.com/digitalmethodsinitiative/dmi-instascraper/issues) or send an e-mail to bugs@digitalmethods.net. It helps to include a screenshot of the app at the moment the bug occurred. 
