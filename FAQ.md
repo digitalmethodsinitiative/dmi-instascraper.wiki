@@ -3,6 +3,8 @@
 ## Why is the scraper so slow?
 Instagram tries to prevent scraping. To that end, when it detects automatic access to its data it will block access. One way to prevent this is to leave enough time between requests to the site that Instagram's scrape detection is not triggered. Unfortunately, this has the obvious side effect of making scrapes slower.
 
+Scraping comments will also make scraping considerably slower as each comment requires extra requests to Instagram.
+
 ## Why is the app so big?
 The app itself is relatively small, written in the Python programming language. To run Python code, your computer needs all kinds of extra data and files. These are included with the stand-alone apps you can download for Windows and macOS, making the downloads relatively large for such a small app. If this is an issue, check whether you have Python installed on your computer already, and run the app through the 'Via pip' method described in the readme.
 
